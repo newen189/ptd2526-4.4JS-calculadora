@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+main{
+    display: block;
+    text-align: center;
+    width: 550px;
+    background-color: aquamarine;
+    padding: 30px;
+    margin-inline: auto;
+}
+.display-grid{
+    display: grid;
+    grid-template-columns: auto;
+}
+button{
+    padding: 5px;
+}
+.num{
+    margin-bottom: 10px;
+}
